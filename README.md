@@ -197,4 +197,4 @@ migrate, the tool functions here carry over unchanged; only the server bootstrap
 
 ## License
 
-MIT.
+GPL-3.0-only.

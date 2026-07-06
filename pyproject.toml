@@ -1,10 +1,10 @@
 [project]
-name = "wordle-mcp"
+name = "wordlebot"
 version = "0.1.0"
 description = "An MCP server that helps solve Wordle by filtering a static word list against your clues."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = { text = "GPL-3.0-only" }
 dependencies = [
     # v1.x is the stable, production-recommended line of the MCP Python SDK.
     # Pinned <2 because v2 (targeting the 2026-07-28 spec) renames FastMCP->MCPServer
