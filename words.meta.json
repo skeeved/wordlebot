@@ -1,0 +1,10 @@
+{
+  "source_name": "tabatkins/wordle-list",
+  "source_url": "https://raw.githubusercontent.com/tabatkins/wordle-list/main/words",
+  "description": "All words accepted as valid guesses by Wordle, extracted from the game's source code by the upstream maintainer.",
+  "retrieved_utc": "2026-07-02T16:45:59Z",
+  "word_count": 14855,
+  "sha256": "ba86911aea83d038d53c0999fe6cbe310c8f59d2b79626c73bd0cd0773adc320",
+  "normalization": "lowercased, de-duplicated, sorted; every entry validated as exactly 5 ASCII letters",
+  "note": "This is the set of ACCEPTED GUESSES. Since the NYT acquisition, the live daily-answer subset drifts and is not guaranteed to match any static list. This solver filters accepted words against clues; it does not predict the specific daily answer."
+}
