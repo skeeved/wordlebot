@@ -1,4 +1,4 @@
-# wordle-mcp
+# wordlebot
 
 An [MCP](https://modelcontextprotocol.io) server that helps solve Wordle. You tell it which
 letters were hits, misses, or in the wrong spot; it returns five-letter words consistent with
@@ -37,7 +37,7 @@ python scripts/refresh_wordlist.py
 Requires Python 3.10+.
 
 ```bash
-git clone <this-repo> && cd wordle-mcp
+git clone https://github.com/skeeved/wordlebot && cd wordlebot
 python -m venv .venv && source .venv/bin/activate
 pip install -e .
 ```
@@ -68,8 +68,8 @@ Open Claude Desktop Settings → Developer → Edit Config and add or update
 ```json
 {
   "mcpServers": {
-    "wordle-solver": {
-      "command": "/absolute/path/to/wordle-mcp/.venv/bin/wordle-mcp"
+    "wordlebot": {
+      "command": "/<path>/wordlebot/.venv/bin/wordlebot"
     }
   }
 }
@@ -80,9 +80,9 @@ If you prefer not to activate the virtual environment, run it through `uv` inste
 ```json
 {
   "mcpServers": {
-    "wordle-solver": {
+    "wordlebot": {
       "command": "uv",
-      "args": ["--directory", "/absolute/path/to/wordle-mcp", "run", "wordle-mcp"]
+      "args": ["--directory", "/<path>/wordlebot", "run", "wordlebot"]
     }
   }
 }
@@ -96,7 +96,7 @@ an MCP server indicator and expose the server's tools.
 To try the server outside of a host app, use the MCP Inspector:
 
 ```bash
-npx @modelcontextprotocol/inspector wordle-mcp
+npx @modelcontextprotocol/inspector wordlebot
 ```
 
 ## Connect it to VS Code
@@ -110,9 +110,9 @@ Example workspace configuration:
 ```json
 {
   "servers": {
-    "wordle-solver": {
+    "wordlebot": {
       "type": "stdio",
-      "command": "/absolute/path/to/wordle-mcp/.venv/bin/wordle-mcp"
+      "command": "/<path>/wordlebot/.venv/bin/wordlebot"
     }
   }
 }
@@ -126,7 +126,7 @@ Or, if you want VS Code to launch it through `uv`:
     "wordle-solver": {
       "type": "stdio",
       "command": "uv",
-      "args": ["--directory", "/absolute/path/to/wordle-mcp", "run", "wordle-mcp"]
+      "args": ["--directory", "/<path>/wordlebot/.venv/bin", "run", "wordlebot"]
     }
   }
 }
